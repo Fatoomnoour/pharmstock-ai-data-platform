@@ -1,0 +1,40 @@
+name: 'pharmacy_stock'
+version: '1.0.0'
+config-version: 2
+
+profile: 'pharmacy_bigquery'
+
+model-paths: ["staging", "intermediate", "marts"]
+analysis-paths: ["analyses"]
+test-paths: ["tests"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+
+target-path: "target"
+clean-targets: ["target", "dbt_packages"]
+
+models:
+  pharmacy_stock:
+
+    staging:
+      +materialized: view
+      +schema: pharmacy_staging
+      +tags: ["staging"]
+
+    intermediate:
+      +materialized: ephemeral
+      +tags: ["intermediate"]
+
+    marts:
+      +materialized: table
+      +schema: pharmacy_marts
+      +tags: ["marts"]
+      +partition_by:
+        field: "snapshot_date"
+        data_type: "date"
+      +cluster_by: ["pharmacy_id", "drug_id"]
+
+vars:
+  start_date: '2024-01-01'
+  low_stock_threshold: 20
+  critical_expiry_days: 30

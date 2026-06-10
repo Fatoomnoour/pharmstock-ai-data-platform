@@ -1,0 +1,43 @@
+# infra/docker/Dockerfile.spark
+FROM apache/spark:latest
+
+USER root
+
+# GCS connector jar
+ADD https://storage.googleapis.com/hadoop-lib/gcs/gcs-connector-hadoop3-latest.jar \
+    /opt/spark/jars/gcs-connector.jar
+
+# Spark BigQuery connector
+ADD https://github.com/GoogleCloudDataproc/spark-bigquery-connector/releases/download/0.43.1/spark-3.5-bigquery-0.43.1.jar \
+    /opt/spark/jars/spark-bigquery-connector.jar
+
+# Python dependencies
+COPY requirements-spark.txt /tmp/requirements-spark.txt
+RUN pip install --no-cache-dir -r /tmp/requirements-spark.txt
+
+# Spark Kafka connector for Spark 4.x / Scala 2.13
+ADD https://repo1.maven.org/maven2/org/apache/spark/spark-sql-kafka-0-10_2.13/4.1.2/spark-sql-kafka-0-10_2.13-4.1.2.jar \
+    /opt/spark/jars/spark-sql-kafka-0-10_2.13-4.1.2.jar
+
+ADD https://repo1.maven.org/maven2/org/apache/spark/spark-token-provider-kafka-0-10_2.13/4.1.2/spark-token-provider-kafka-0-10_2.13-4.1.2.jar \
+    /opt/spark/jars/spark-token-provider-kafka-0-10_2.13-4.1.2.jar
+
+ADD https://repo1.maven.org/maven2/org/apache/kafka/kafka-clients/4.0.0/kafka-clients-4.0.0.jar \
+    /opt/spark/jars/kafka-clients-4.0.0.jar
+
+ADD https://repo1.maven.org/maven2/org/apache/commons/commons-pool2/2.12.0/commons-pool2-2.12.0.jar \
+    /opt/spark/jars/commons-pool2-2.12.0.jar
+
+# Spark environment
+ENV SPARK_HOME=/opt/spark
+ENV PATH="${SPARK_HOME}/bin:${PATH}"
+ENV PYTHONPATH=/app
+
+# Project code
+COPY . /app
+WORKDIR /app
+
+# Create a real Linux user so Spark/Hadoop can resolve the effective user
+RUN useradd -m -u 1001 sparkuser && chown -R sparkuser:sparkuser /app /opt/spark
+
+USER sparkuser

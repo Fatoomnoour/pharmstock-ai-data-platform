@@ -1,0 +1,17 @@
+version: 2
+
+models:
+
+  
+
+  - name: mart_inventory_kpis
+    description: Inventory KPIs
+    columns:
+      - name: snapshot_date
+        tests: [not_null]
+
+  - name: mart_demand_signals
+    description: ML feature store
+    columns:
+      - name: signal_date
+        tests: [not_null]

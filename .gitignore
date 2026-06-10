@@ -1,0 +1,15 @@
+venv/
+.env
+keys/
+logs/
+airflow/logs/
+mlruns/
+warehouse/
+checkpoints/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.log
+clean_tree*.txt
+review_bundle.zip

@@ -1,0 +1,11 @@
+﻿**/__pycache__
+**/venv
+**/.git
+**/.env
+airflow/logs/*
+airflow/plugins/__pycache__
+airflow/plugins/*.pyc
+ml/chroma_db/*/data_level*.bin
+ml/mlflow.db
+*.log
+tmp

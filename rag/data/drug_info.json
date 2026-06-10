@@ -1,0 +1,66 @@
+[
+  {
+    "id": "D001",
+    "name": "Paracetamol 500mg",
+    "category": "analgesic",
+    "description": "Used for pain relief and fever reduction. OTC drug. Reorder level 50 units.",
+    "storage": "Store below 25C",
+    "supplier": "SUP001"
+  },
+  {
+    "id": "D002",
+    "name": "Amoxicillin 250mg",
+    "category": "antibiotic",
+    "description": "Broad-spectrum antibiotic. Requires prescription. Reorder level 30 units.",
+    "storage": "Store below 25C, away from moisture",
+    "supplier": "SUP002"
+  },
+  {
+    "id": "D003",
+    "name": "Metformin 500mg",
+    "category": "antidiabetic",
+    "description": "First-line treatment for type 2 diabetes. Requires prescription. Reorder level 40 units.",
+    "storage": "Store at room temperature",
+    "supplier": "SUP001"
+  },
+  {
+    "id": "D004",
+    "name": "Losartan 50mg",
+    "category": "antihypertensive",
+    "description": "Used for high blood pressure treatment. Requires prescription. Reorder level 30 units.",
+    "storage": "Store at room temperature, away from moisture",
+    "supplier": "SUP003"
+  },
+  {
+    "id": "D005",
+    "name": "Omeprazole 20mg",
+    "category": "gastrointestinal",
+    "description": "Used for heartburn, acid reflux, and stomach ulcers. OTC drug. Reorder level 40 units.",
+    "storage": "Store below 25C",
+    "supplier": "SUP001"
+  },
+  {
+    "id": "D006",
+    "name": "Ibuprofen 400mg",
+    "category": "anti-inflammatory",
+    "description": "Used for pain, inflammation, and fever. OTC drug. Reorder level 50 units.",
+    "storage": "Store below 25C",
+    "supplier": "SUP002"
+  },
+  {
+    "id": "D007",
+    "name": "Cetirizine 10mg",
+    "category": "antihistamine",
+    "description": "Used for allergy symptoms, hay fever, and hives. OTC drug. Reorder level 35 units.",
+    "storage": "Store at room temperature",
+    "supplier": "SUP003"
+  },
+  {
+    "id": "D008",
+    "name": "Sulfasalazine 500mg",
+    "category": "anti-inflammatory",
+    "description": "Used for rheumatoid arthritis and inflammatory bowel disease. Requires prescription. Reorder level 25 units.",
+    "storage": "Store below 25C, away from light",
+    "supplier": "SUP002"
+  }
+]

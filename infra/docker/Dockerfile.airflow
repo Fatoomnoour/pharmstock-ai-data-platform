@@ -1,0 +1,12 @@
+FROM apache/airflow:2.10.0-python3.11
+
+USER airflow
+
+COPY requirements-airflow.txt /requirements-airflow.txt
+COPY requirements-ml.txt /requirements-ml.txt
+
+RUN pip install --no-cache-dir -r /requirements-airflow.txt \
+    && pip install --no-cache-dir -r /requirements-ml.txt
+
+COPY airflow/dags/ /opt/airflow/dags/
+COPY airflow/plugins/ /opt/airflow/plugins/

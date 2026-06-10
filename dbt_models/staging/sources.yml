@@ -1,0 +1,58 @@
+version: 2
+sources:
+  - name: pharmacy_raw
+    database: "{{ env_var('GCP_PROJECT_ID') }}"
+    schema: pharmacy_raw
+    description: Raw events from Spark Structured Streaming
+    freshness:
+      warn_after:  {count: 1, period: hour}
+      error_after: {count: 6, period: hour}
+    tables:
+
+      - name: fact_sales_raw
+        description: Sales events from Spark
+        loaded_at_field: ingestion_ts
+        columns:
+          - name: event_id
+            tests: [unique, not_null]
+          - name: pharmacy_id
+            tests: [not_null]
+          - name: drug_id
+            tests: [not_null]
+          - name: quantity_sold
+            tests:
+              - not_null
+              - dbt_utils.accepted_range:
+                  min_value: 1
+                  max_value: 10000
+
+      - name: fact_inventory_raw
+        description: Inventory restock events
+        loaded_at_field: ingestion_ts
+        columns:
+          - name: event_id
+            tests: [unique, not_null]
+
+      - name: fact_expiry_alerts
+        description: Expiry alert events
+        loaded_at_field: ingestion_ts
+
+      - name: fact_returns_raw
+        description: Drug return events
+        loaded_at_field: ingestion_ts
+
+      - name: sales_hourly_agg
+        description: Hourly aggregations from Spark
+        loaded_at_field: ingestion_ts
+
+      - name: drugs
+        description: Drug reference/dimension table (static)
+        columns:
+          - name: drug_id
+            tests: [unique, not_null]
+          - name: drug_name
+            tests: [not_null]
+          - name: category
+            tests: [not_null]
+          - name: is_active
+            tests: [not_null]

@@ -1,0 +1,45 @@
+data:
+  source: local
+  csv_path: ml/mock_data/demand_signals.csv
+  target_col: daily_qty_sold
+  date_col: signal_date
+  lookback_days: 365
+  forecast_horizon: 30
+
+features:
+  lag_days: [1, 7, 14, 30]
+  rolling_windows: [7, 30]
+  categorical:
+    - category
+    - season
+    - demand_velocity
+    - stock_status
+  numerical:
+    - day_of_week
+    - week_of_year
+    - month_number
+    - is_weekend
+    - current_stock
+    - reorder_urgency_score
+
+xgboost:
+  n_estimators: 300
+  max_depth: 3
+  learning_rate: 0.1
+  subsample: 0.8
+  colsample_bytree: 0.8
+  min_child_weight: 3
+  random_state: 42
+  n_jobs: 1
+  early_stopping_rounds: 5
+
+mlflow:
+  tracking_uri: http://pharmacy-mlflow:5000
+  artifact_root: /opt/airflow/ml/mlruns
+  experiment_name: pharmacy_demand_xgb
+  model_name: demand_forecaster_xgb
+
+registry:
+  mae_max: 15.0
+  mape_max: 0.25
+  min_improvement_pct: 0.05

@@ -1,0 +1,137 @@
+[
+  {
+    "symptom_ar": "صداع",
+    "symptom_en": "headache",
+    "related_drugs": ["D001", "D006"],
+    "advice_ar": "يمكن استخدام الباراسيتامول 500mg أو الايبوبروفين 400mg. يفضل استشارة الصيدلي قبل الاستخدام.",
+    "advice_en": "You may use Paracetamol 500mg or Ibuprofen 400mg. Please consult a pharmacist before use.",
+    "category": "common",
+    "requires_rx": false
+  },
+  {
+    "symptom_ar": "حمى",
+    "symptom_en": "fever",
+    "related_drugs": ["D001"],
+    "advice_ar": "يمكن استخدام الباراسيتامول 500mg لخفض الحرارة. إذا استمرت الحرارة أكثر من 3 أيام، يرجى مراجعة الطبيب.",
+    "advice_en": "You may use Paracetamol 500mg to reduce fever. If fever persists more than 3 days, consult a doctor.",
+    "category": "common",
+    "requires_rx": false
+  },
+  {
+    "symptom_ar": "الم في الجسم",
+    "symptom_en": "body pain",
+    "related_drugs": ["D001", "D006"],
+    "advice_ar": "يمكن استخدام الباراسيتامول أو الايبوبروفين لتخفيف آلام الجسم.",
+    "advice_en": "You may use Paracetamol or Ibuprofen for body pain relief.",
+    "category": "common",
+    "requires_rx": false
+  },
+  {
+    "symptom_ar": "حساسيه",
+    "symptom_en": "allergy",
+    "related_drugs": ["D007"],
+    "advice_ar": "يمكن استخدام السيتريزين 10mg لتخفيف أعراض الحساسية.",
+    "advice_en": "You may use Cetirizine 10mg for allergy symptom relief.",
+    "category": "common",
+    "requires_rx": false
+  },
+  {
+    "symptom_ar": "حكة",
+    "symptom_en": "itching",
+    "related_drugs": ["D007"],
+    "advice_ar": "يمكن استخدام السيتريزين 10mg لتخفيف الحكة.",
+    "advice_en": "You may use Cetirizine 10mg for itching relief.",
+    "category": "common",
+    "requires_rx": false
+  },
+  {
+    "symptom_ar": "الم في المعدة",
+    "symptom_en": "stomach pain",
+    "related_drugs": ["D005"],
+    "advice_ar": "يمكن استخدام اوميبرازول 20mg لتخفيف حموضة المعدة. يفضل استشارة الطبيب إذا استمر الألم.",
+    "advice_en": "You may use Omeprazole 20mg for stomach acid relief. Consult a doctor if pain persists.",
+    "category": "common",
+    "requires_rx": false
+  },
+  {
+    "symptom_ar": "حموضه",
+    "symptom_en": "heartburn",
+    "related_drugs": ["D005"],
+    "advice_ar": "يمكن استخدام اوميبرازول 20mg لعلاج الحموضة. يؤخذ قبل الأكل.",
+    "advice_en": "You may use Omeprazole 20mg for heartburn. Take before meals.",
+    "category": "common",
+    "requires_rx": false
+  },
+  {
+    "symptom_ar": "كحه",
+    "symptom_en": "cough",
+    "related_drugs": ["D002"],
+    "advice_ar": "قد تحتاج إلى مضاد حيوي إذا كانت الكحة مصحوبة ببلغم. يرجى استشارة الطبيب. للكحة الجافة، يمكن استخدام أدوية السعال المتاحة دون وصفة.",
+    "advice_en": "You may need an antibiotic if cough is productive. Please consult a doctor. For dry cough, OTC cough medicines may help.",
+    "category": "caution",
+    "requires_rx": true
+  },
+  {
+    "symptom_ar": "الم في الاسنان",
+    "symptom_en": "toothache",
+    "related_drugs": ["D001", "D006"],
+    "advice_ar": "يمكن استخدام الباراسيتامول أو الايبوبروفين لتخفيف ألم الأسنان مؤقتاً. يرجى زيارة طبيب الاسنان.",
+    "advice_en": "You may use Paracetamol or Ibuprofen for temporary toothache relief. Please visit a dentist.",
+    "category": "common",
+    "requires_rx": false
+  },
+  {
+    "symptom_ar": "الم في المفاصل",
+    "symptom_en": "joint pain",
+    "related_drugs": ["D001", "D006"],
+    "advice_ar": "يمكن استخدام الباراسيتامول أو الايبوبروفين لتخفيف آلام المفاصل. إذا استمر الألم، يرجى مراجعة الطبيب.",
+    "advice_en": "You may use Paracetamol or Ibuprofen for joint pain relief. Consult a doctor if pain persists.",
+    "category": "common",
+    "requires_rx": false
+  },
+  {
+    "symptom_ar": "زكام",
+    "symptom_en": "cold",
+    "related_drugs": ["D001", "D007"],
+    "advice_ar": "يمكن استخدام الباراسيتامول للحمى والآلام المصاحبة للزكام، والسيتريزين لتخفيف اعراض الحساسية. ينصح بالراحة وشرب السوائل.",
+    "advice_en": "You may use Paracetamol for fever and pains, and Cetirizine for allergy-like symptoms. Rest and drink fluids.",
+    "category": "common",
+    "requires_rx": false
+  },
+  {
+    "symptom_ar": "دور برد",
+    "symptom_en": "flu",
+    "related_drugs": ["D001"],
+    "advice_ar": "يمكن استخدام الباراسيتامول لخفض الحرارة وتخفيف الآلام. ينصح بالراحة التامة وشرب السوائل الدافئة. إذا استمرت الاعراض اكثر من ٣ ايام، يرجى مراجعة الطبيب.",
+    "advice_en": "Use Paracetamol for fever and pain relief. Get plenty of rest and warm fluids. If symptoms persist more than 3 days, consult a doctor.",
+    "category": "caution",
+    "requires_rx": false
+  },
+  {
+    "symptom_ar": "إمساك",
+    "symptom_en": "constipation",
+    "related_drugs": [],
+    "advice_ar": "ننصح بشرب كمية كافية من الماء (٨ اكواب يومياً) وزيادة الألياف في الطعام. تتوفر ملينات بدون وصفة في الصيدلية.",
+    "advice_en": "Drink plenty of water (8 glasses daily) and increase fiber intake. OTC laxatives are available at the pharmacy.",
+    "category": "advice",
+    "requires_rx": false
+  },
+  {
+    "symptom_ar": "إسهال",
+    "symptom_en": "diarrhea",
+    "related_drugs": [],
+    "advice_ar": "ننصح بشرب سوائل كثيرة لتعويض السوائل المفقودة. تتوفر محاليل الجفاف في الصيدلية. إذا استمر لأكثر من يومين، يرجى مراجعة الطبيب.",
+    "advice_en": "Drink plenty of fluids to replace lost fluids. Oral rehydration solutions are available. If it persists more than 2 days, consult a doctor.",
+    "category": "advice",
+    "requires_rx": false
+  },
+  {
+    "symptom_ar": "إرهاق",
+    "symptom_en": "fatigue",
+    "related_drugs": [],
+    "advice_ar": "الإرهاق قد يكون بسبب فقر الدم أو نقص الفيتامينات. ننصح بفحص الدم. تتوفر مكملات الحديد والفيتامينات في الصيدلية.",
+    "advice_en": "Fatigue may be due to anemia or vitamin deficiency. A blood test is recommended. Iron and vitamin supplements are available.",
+    "category": "advice",
+    "requires_rx": false
+  }
+]

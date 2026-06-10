@@ -1,0 +1,9 @@
+alert_type,severity,item,value,message,created_at
+HIGH_RETURNS,HIGH,D001,117,High return pattern detected: 117 returns.,2026-06-10T14:09:07.865827
+HIGH_RETURNS,HIGH,D002,137,High return pattern detected: 137 returns.,2026-06-10T14:09:07.865864
+HIGH_RETURNS,HIGH,D003,111,High return pattern detected: 111 returns.,2026-06-10T14:09:07.865889
+HIGH_RETURNS,HIGH,D004,117,High return pattern detected: 117 returns.,2026-06-10T14:09:07.865911
+HIGH_RETURNS,HIGH,D005,134,High return pattern detected: 134 returns.,2026-06-10T14:09:07.865939
+HIGH_RETURNS,HIGH,D006,113,High return pattern detected: 113 returns.,2026-06-10T14:09:07.865961
+HIGH_RETURNS,HIGH,D007,130,High return pattern detected: 130 returns.,2026-06-10T14:09:07.865980
+HIGH_RETURNS,HIGH,D008,116,High return pattern detected: 116 returns.,2026-06-10T14:09:07.866000
