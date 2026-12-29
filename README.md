@@ -1,6 +1,10 @@
 # Pharmacy Stock Monitoring
 
-End-to-end data pipeline for pharmacy stock monitoring, demand forecasting, and real-time alerting.
+Which medicines are about to run out, in which pharmacy, and how much will sell next month. This pipeline takes pharmacy events as they happen, flags low stock and near-expiry items, and forecasts demand.
+
+This was a team capstone project. My part (Fatma Nour) was the machine learning: the demand forecasting models and connecting them to the rest of the pipeline. That code is in [`ml/`](ml/).
+
+![Overview page of the dashboard, running on the sample data in this repo](docs/dashboard-overview.png)
 
 ## Architecture
 
@@ -77,20 +81,6 @@ docker-compose -f infra/docker/docker-compose.yml up -d
 6. **RAG** indexes drug data + forecasts into ChromaDB for chatbot
 7. **Dashboard** visualizes KPIs, forecasts, and chatbot
 8. **Airflow** orchestrates daily dbt runs, weekly ML retraining, vector index updates
-
-## Key Fixes Applied
-
-- Fixed SQL syntax errors (trailing commas, wrong column refs) in dbt models
-- Fixed Dockerfile paths and Docker Compose volume mounts
-- Added missing `drugs` source to dBT `sources.yml`
-- Fixed low_stock_job.py business logic (was inverted)
-- Consolidated duplicate Dockerfiles to `infra/docker/`
-- Standardized Airflow version to 2.10.x
-- Removed dead dependencies (langchain, pinecone)
-- Added 21 Python tests (ingestion schemas, ML metrics, feature engineering)
-- Fixed 70+ lint issues via ruff
-- Created checkpoints/ directory for Spark streaming
-- Added experiment None-check in ML retrain DAG
 
 ## Environment Variables
 
